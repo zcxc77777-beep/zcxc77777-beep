@@ -5,7 +5,7 @@
 <p align="center"><strong>Java 后端开发 · AI 应用 · 自动化工具</strong></p>
 
 <p align="center">
-  我喜欢把编程中反复遇到的问题做成小工具。<br>
+  我喜欢把编程中反复遇到的问题做成小工具。
   最近在研究怎样让编程助手记住项目背景，也在练习处理并发写入冲突。
 </p>
 
@@ -42,14 +42,14 @@
       <h3>🌿 <a href="https://github.com/zcxc77777-beep/Qimu-AI">栖木 Qimu</a></h3>
       <p><strong>AI 项目记忆检索</strong></p>
       <p><img src="badges/qimu.svg" alt="Python、FastAPI、asyncio"></p>
-      <p>并发查询文档与项目记忆。记忆服务超时，仍能读到本地文档。</p>
+      <p>并发检索文档和项目记忆，合并重复结果并保留来源。记忆服务超时，仍能查看本地文档。</p>
       <p><a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/qimu.py#L66-L109">源码</a> · <a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/test_qimu.py#L46-L62">测试</a> · <a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/main/preview.png">预览</a></p>
     </td>
     <td align="center" valign="top" width="50%">
       <h3>🖥️ <a href="https://github.com/zcxc77777-beep/LanGate">LanGate</a></h3>
       <p><strong>模拟设备控制台</strong></p>
       <p><img src="badges/langate.svg" alt="Go、React、TypeScript"></p>
-      <p>保存时核对版本号，防止旧页面覆盖最新的设备配置。</p>
+      <p>两个窗口同时编辑设备，保存时核对版本号。过期请求返回 HTTP 409，页面加载最新配置。</p>
       <p><a href="https://github.com/zcxc77777-beep/LanGate/blob/2db019b4aa7af69a69ef31dc6559be8213a07dbc/main.go#L57-L85">源码</a> · <a href="https://github.com/zcxc77777-beep/LanGate/blob/2db019b4aa7af69a69ef31dc6559be8213a07dbc/main_test.go#L38-L53">测试</a> · <a href="https://github.com/zcxc77777-beep/LanGate/blob/main/preview.png">预览</a></p>
     </td>
   </tr>
@@ -58,14 +58,14 @@
       <h3>📄 <a href="https://github.com/zcxc77777-beep/LabReport-Kit">LabReport-Kit</a></h3>
       <p><strong>实验报告生成与校验</strong></p>
       <p><img src="badges/report.svg" alt="Python、python-docx"></p>
-      <p>导出 Word 报告，标出差异并逐行核对打包结果。</p>
+      <p>从实验记录生成 Word 报告，标出与预期不符的结果。打包后逐行核对报告和原始记录。</p>
       <p><a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/report.py">源码</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/sample.json">样例</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/preview.png">预览</a></p>
     </td>
     <td align="center" valign="top" width="50%">
       <h3>📦 <a href="https://github.com/zcxc77777-beep/Vue-Inventory">Vue-Inventory</a></h3>
       <p><strong>木屿商品管理</strong></p>
       <p><img src="badges/inventory.svg" alt="Vue 3、Element Plus"></p>
-      <p>按条件筛选商品，提醒低库存，删除后自动校正页码。</p>
+      <p>按多个条件筛选商品，标记库存不足的条目。删掉末页最后一件商品后，自动回到有效页。</p>
       <p><a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/inventory.js">源码</a> · <a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/inventory.test.js">测试</a> · <a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/preview.png">预览</a></p>
     </td>
   </tr>
