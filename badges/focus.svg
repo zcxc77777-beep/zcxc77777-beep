@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" viewBox="0 0 218 28" role="img" aria-label="FOCUS JAVA &amp; AI TOOLS">
+  <path fill="#54575b" d="M0 0h80v28H0z"/>
+  <path fill="#2876b6" d="M80 0h138v28H80z"/>
+  <g transform="translate(9 7)" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m7 1 6 3-6 3-6-3zM1 7l6 3 6-3M1 10l6 3 6-3"/></g>
+  <g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" font-weight="700" letter-spacing="1">
+    <text x="30" y="18">FOCUS</text>
+    <text x="149" y="18" text-anchor="middle">JAVA &amp; AI TOOLS</text>
+  </g>
+</svg>
