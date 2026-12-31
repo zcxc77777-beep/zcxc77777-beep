@@ -11,17 +11,18 @@
 
 <p align="center">
   <a href="https://github.com/zcxc77777-beep?tab=repositories"><img src="badges/github.svg" alt="GitHub · zcxc77777-beep"></a>
-  <a href="#projects"><img src="badges/focus.svg" alt="Focus · Java and AI Tools"></a>
+  <a href="#user-content-projects"><img src="badges/focus.svg" alt="Focus · Java and AI Tools"></a>
   <a href="https://github.com/zcxc77777-beep/zcxc77777-beep/issues"><img src="badges/talk.svg" alt="Let's talk · GitHub Issues"></a>
 </p>
 
 <p align="center">
-  <a href="#about">关于我</a> · <a href="#projects">代表项目</a> · <a href="#engineering">技术与工程</a> · <a href="#experiments">动手体验</a>
+  <a href="#user-content-about">关于我</a> · <a href="#user-content-projects">代表项目</a> · <a href="#user-content-engineering">技术与工程</a> · <a href="#user-content-experiments">动手体验</a>
 </p>
+
+<a name="about"></a>
 
 ---
 
-<a name="about"></a>
 ## ⚡ 关于我
 
 - **后端开发**　用 Java 和 Spring Boot 开发过在线音乐系统，支持歌曲搜索和用户管理，熟悉 MySQL 基础操作。
@@ -29,9 +30,10 @@
 - **日常自动化**　用 Python 整理实验记录，把生成 Word 报告和核对结果放到同一个工具里。
 - **工程实践**　用自动化测试复现超时、并发冲突和分页边界问题，在 GitHub Actions 中验证。
 
+<a name="projects"></a>
+
 ---
 
-<a name="projects"></a>
 ## 🚀 代表项目
 
 <table>
@@ -47,7 +49,7 @@
       <h3>🖥️ <a href="https://github.com/zcxc77777-beep/LanGate">LanGate</a></h3>
       <p><strong>模拟设备控制台</strong></p>
       <p><img src="badges/langate.svg" alt="Go、React、TypeScript"></p>
-      <p>两个窗口同时修改设备时，校验版本号，防止旧页面覆盖新配置。</p>
+      <p>保存时核对版本号，防止旧页面覆盖最新的设备配置。</p>
       <p><a href="https://github.com/zcxc77777-beep/LanGate/blob/2db019b4aa7af69a69ef31dc6559be8213a07dbc/main.go#L57-L85">源码</a> · <a href="https://github.com/zcxc77777-beep/LanGate/blob/2db019b4aa7af69a69ef31dc6559be8213a07dbc/main_test.go#L38-L53">测试</a> · <a href="https://github.com/zcxc77777-beep/LanGate/blob/main/preview.png">预览</a></p>
     </td>
   </tr>
@@ -56,31 +58,33 @@
       <h3>📄 <a href="https://github.com/zcxc77777-beep/LabReport-Kit">LabReport-Kit</a></h3>
       <p><strong>实验报告生成与校验</strong></p>
       <p><img src="badges/report.svg" alt="Python、python-docx"></p>
-      <p>将实验记录导出为 Word，标注结果差异，再逐行核对打包后的数据。</p>
+      <p>导出 Word 报告，标出差异并逐行核对打包结果。</p>
       <p><a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/report.py">源码</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/sample.json">样例</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/preview.png">预览</a></p>
     </td>
     <td align="center" valign="top" width="50%">
       <h3>📦 <a href="https://github.com/zcxc77777-beep/Vue-Inventory">Vue-Inventory</a></h3>
       <p><strong>木屿商品管理</strong></p>
       <p><img src="badges/inventory.svg" alt="Vue 3、Element Plus"></p>
-      <p>组合筛选商品并标记低库存。删掉末页最后一件商品后，自动回到有效页。</p>
+      <p>按条件筛选商品，提醒低库存，删除后自动校正页码。</p>
       <p><a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/inventory.js">源码</a> · <a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/inventory.test.js">测试</a> · <a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/preview.png">预览</a></p>
     </td>
   </tr>
 </table>
 
+<a name="engineering"></a>
+
 ---
 
-<a name="engineering"></a>
 ## 🛠️ 技术与工程
 
 - **请求共享**　栖木按项目、关键词和故障模式合并并发查询。一个调用方取消等待，其他调用方仍能拿到结果。[查看取消测试](https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/test_qimu.py#L72-L94)
 - **并发写入**　LanGate 在写锁内校验版本号。10 个请求并发更新同一版本，只有 1 个成功。[查看竞态检测](https://github.com/zcxc77777-beep/LanGate/actions/workflows/verify.yml)
 - **回归验证**　栖木的 13 项测试在 Python 3.11 和 3.12 下运行，覆盖项目隔离、缓存过期和服务恢复。[查看测试记录](https://github.com/zcxc77777-beep/Qimu-AI/actions/workflows/tests.yml)
 
+<a name="experiments"></a>
+
 ---
 
-<a name="experiments"></a>
 ## 🧪 动手体验
 
 两个项目都能在本地用虚构数据运行。
