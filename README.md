@@ -5,8 +5,8 @@
 <p align="center"><strong>Java 后端开发 · AI 应用 · 自动化工具</strong></p>
 
 <p align="center">
-  我喜欢把编程中反复遇到的问题做成小工具。
-  最近在研究怎样让编程助手记住项目背景，也在练习处理并发写入冲突。
+  我在做栖木，让不同的编程助手能接着上次的项目进度工作。<br>
+  也在开发实验报告插件，减少整理材料和逐项核对的重复劳动。
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 ## ⚡ 关于我
 
 - **后端开发**　用 Java 和 Spring Boot 开发过在线音乐系统，支持歌曲搜索和用户管理，熟悉 MySQL 基础操作。
-- **AI 工具**　切换编程助手时，我希望少重复交代项目背景。这是我做 [栖木](https://github.com/zcxc77777-beep/Qimu-AI) 的起点。
-- **日常自动化**　用 Python 整理实验记录，把生成 Word 报告和核对结果放到同一个工具里。
-- **工程实践**　用自动化测试复现超时、并发冲突和分页边界问题，在 GitHub Actions 中验证。
+- **AI 工具**　在 [栖木](https://github.com/zcxc77777-beep/Qimu-AI) 里按项目检索文档和记忆，让助手能找回之前的决策。
+- **插件开发**　用 Codex 插件按课程模板生成实验报告，核对截图、工程版本和交付包。
+- **工程实践**　用自动化测试复现超时、并发冲突和报告数据不一致的问题，在 GitHub Actions 中验证。
 
 <a name="projects"></a>
 
@@ -38,13 +38,16 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <td align="center" colspan="2">
       <h3>🌿 <a href="https://github.com/zcxc77777-beep/Qimu-AI">栖木 Qimu</a></h3>
-      <p><strong>AI 项目记忆检索</strong></p>
+      <p><strong>本地模型与跨助手项目记忆</strong></p>
       <p><img src="badges/qimu.svg" alt="Python、FastAPI、asyncio"></p>
-      <p>并发检索文档和项目记忆，合并重复结果并保留来源。记忆服务超时，仍能查看本地文档。</p>
-      <p><a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/qimu.py#L66-L109">源码</a> · <a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/test_qimu.py#L46-L62">测试</a> · <a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/main/preview.png">预览</a></p>
+      <p><strong>本地完整版</strong>　用 Ollama 在本机运行 Qwen 模型。Hindsight 保存和召回项目记忆，栖木将它们与本地文档一起检索。</p>
+      <p><strong>GitHub 公开版</strong>　用虚构数据演示项目隔离、并发检索、结果去重和超时降级，无需模型或记忆库。</p>
+      <p><a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/qimu.py#L66-L109">公开版源码</a> · <a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/6d64fde4da11f1c8c06eb763f02bbae2327d2145/test_qimu.py#L46-L62">测试</a> · <a href="https://github.com/zcxc77777-beep/Qimu-AI/blob/main/preview.png">预览</a></p>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <h3>🖥️ <a href="https://github.com/zcxc77777-beep/LanGate">LanGate</a></h3>
       <p><strong>模拟设备控制台</strong></p>
@@ -52,21 +55,12 @@
       <p>两个窗口同时编辑设备，保存时核对版本号。过期请求返回 HTTP 409，页面加载最新配置。</p>
       <p><a href="https://github.com/zcxc77777-beep/LanGate/blob/2db019b4aa7af69a69ef31dc6559be8213a07dbc/main.go#L57-L85">源码</a> · <a href="https://github.com/zcxc77777-beep/LanGate/blob/2db019b4aa7af69a69ef31dc6559be8213a07dbc/main_test.go#L38-L53">测试</a> · <a href="https://github.com/zcxc77777-beep/LanGate/blob/main/preview.png">预览</a></p>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <h3>📄 <a href="https://github.com/zcxc77777-beep/LabReport-Kit">LabReport-Kit</a></h3>
-      <p><strong>实验报告生成与校验</strong></p>
+      <p><strong>实验报告生成与校验 · Codex 插件</strong></p>
       <p><img src="badges/report.svg" alt="Python、python-docx"></p>
-      <p>从实验记录生成 Word 报告，标出与预期不符的结果。打包后逐行核对报告和原始记录。</p>
-      <p><a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/report.py">源码</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/sample.json">样例</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/preview.png">预览</a></p>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>📦 <a href="https://github.com/zcxc77777-beep/Vue-Inventory">Vue-Inventory</a></h3>
-      <p><strong>木屿商品管理</strong></p>
-      <p><img src="badges/inventory.svg" alt="Vue 3、Element Plus"></p>
-      <p>按多个条件筛选商品，标记库存不足的条目。删掉末页最后一件商品后，自动回到有效页。</p>
-      <p><a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/inventory.js">源码</a> · <a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/inventory.test.js">测试</a> · <a href="https://github.com/zcxc77777-beep/Vue-Inventory/blob/main/preview.png">预览</a></p>
+      <p>公开版提供独立的 Python 命令行工具，可生成 Word 报告、标记差异并校验交付包。</p>
+      <p><a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/report.py">工具源码</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/sample.json">样例</a> · <a href="https://github.com/zcxc77777-beep/LabReport-Kit/blob/main/preview.png">预览</a></p>
     </td>
   </tr>
 </table>
@@ -87,12 +81,15 @@
 
 ## 🧪 动手体验
 
-两个项目都能在本地用虚构数据运行。
+以下三个公开版都能在本地用示例数据运行。
 
 **[栖木](https://github.com/zcxc77777-beep/Qimu-AI#快速运行) · 记忆服务超时，文档还能查到吗？**<br>
 在 Atlas 搜索「发布」，把服务状态切换为「记忆服务超时」。每个来源的超时上限为 250 ms，页面仍会显示本地文档。切换到 Reef，同一个关键词会命中地图项目的发布清单。
 
 **[LanGate](https://github.com/zcxc77777-beep/LanGate#启动) · 旧页面能覆盖新配置吗？**<br>
 用两个窗口打开 Studio 设备。在第一个窗口停用设备并保存，再去第二个窗口修改带宽。旧版本请求会收到 `HTTP 409`，页面随即加载最新配置。
+
+**[实验报告工具](https://github.com/zcxc77777-beep/LabReport-Kit#快速开始) · 生成报告后怎么核对数据？**<br>
+用 `sample.json` 生成 Word 报告和压缩包，再执行 `python report.py check output/bundle.zip`，逐行核对结果表与输入记录。公开仓库未包含完整插件安装包。
 
 <p align="center"><a href="https://github.com/zcxc77777-beep?tab=repositories">浏览全部仓库</a> · <a href="https://github.com/zcxc77777-beep/zcxc77777-beep/issues">在 GitHub Issues 交流</a></p>
